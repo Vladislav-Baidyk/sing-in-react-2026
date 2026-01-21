@@ -1,0 +1,218 @@
+body{
+  padding: 0;
+  margin: 0;
+  background-color:  hsl(235, 18%, 26%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.container{
+  display: flex;
+  background-color: hsl(0, 0%, 100%);
+  border-radius: 20px;
+  width: 100%;
+  height: 100%;
+}
+.left-part{
+  display: flex;
+  flex-direction: column;
+  justify-content: center ;
+  width:60% ;
+  height: 100%;
+  padding: 1rem 0rem 4rem 1rem;
+  font-size: 16px;
+  font-family: "Roboto", sans-serif;
+  gap: 1rem ;
+}
+.header{
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  font-size: 4rem ;
+  color:  hsl(234, 29%, 20%)  ;
+}
+.left-part{
+  font-size: 1rem;
+}
+.galoczka{
+  display: flex;
+  gap:0.3rem;
+  align-items: center;
+}
+.emailContainer{
+  width: 100%;
+  position: relative;
+}
+.emailContainer p:nth-child(1){
+  font-family:  "Roboto", sans-serif;
+  font-weight: bold;
+  color: hsl(234, 29%, 20%) ;
+}
+.error-show{
+  color: red ;
+  position: absolute;
+  display: flex;
+  left:60%;
+  top:0%;
+}
+.error-hide{
+  display: none;
+}
+.input-success{
+  width: 92%;
+  padding :1rem;
+  border-radius: 1rem;
+  border: 0.1px solid hsl(0, 0%,58%);
+}
+.input-error{
+  width: 92%;
+  background-color:  hsl(4, 100%, 97%);
+  border:  0.1px solid hsl(0, 78%, 60%);
+  padding :1rem;
+  border-radius: 1rem;
+  color: hsl(0, 78%, 60%) ;
+}
+.submit{
+  padding: 1rem;
+  border-radius: 1rem;
+  background-color: hsl(234, 29%, 20%);
+  color:hsl(0, 0%, 100%);
+  font-family:  "Roboto", sans-serif;
+}
+
+.right-part{
+  width: 65%;
+  padding:1rem ;
+  display: flex;
+  justify-content: end;
+}
+.img-mobile, .img-tablet, .img-desktop {
+  display: none;
+  width: 100%;
+}
+
+.register{
+  display: flex;
+  background-color: hsl(0, 0%, 100%);
+  border-radius: 20px;
+  width: 30rem;
+  height: 100%;
+  box-shadow: 3px 10px 3px 5px black;
+}
+.register-content{
+  display: flex;
+  flex-direction: column;
+  justify-content:center;
+  align-items: center;
+  padding: 2rem;
+  width: 100%;
+  position: relative;
+}
+.logo{
+  height: 20%;
+  width: 20%;
+}
+.email{
+  font-weight: bolder;
+}
+.register-content h1{
+  color: hsl(234, 29%, 20%);
+  font-weight: bolder;
+    font-family:  "Roboto", sans-serif;
+}
+.dismiss-button{
+  padding: 1rem;
+  border-radius: 1rem;
+  background-color: hsl(234, 29%, 20%);
+  color:hsl(0, 0%, 100%);
+  width: 100%;
+  font-family:  "Roboto", sans-serif;
+  transition: background-color 3s,color 1s;
+}
+.dismiss-button:hover{
+background-color: orange;
+color: hsl(234, 29%, 20%);
+  border: none;
+}
+@media (max-width: 480px) {
+  .img-mobile { display: block;
+                justify-content: center;
+                align-items: center;
+                width: 100%;
+              padding: 0%;
+            margin: 0%; }
+  .container {
+    display:flex;
+    flex-wrap: wrap;
+    flex-direction: column-reverse ;
+     border-radius:0rem;
+     width: 100%;
+     gap: 0rem;
+  }
+  .body{
+    background: none;
+    width: 100vw;
+  }
+  .right-part{
+    padding: 0rem;
+    margin: 0rem;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+ .left-part{
+     padding: 1rem 1rem 0rem 1rem;
+    width: 90vw;
+
+}
+  .header{
+    font-size: 2rem;
+    font-weight: bolder;
+  }
+  .input-error, .input-success{
+    width: 90%;
+  }
+  .error-show{
+    font-size: 1rem;
+  }
+  .register{
+    min-height: 100vh;
+    width: 100%;
+    border-radius: 0rem;
+    box-shadow: none;
+  }
+  .register-content{
+    justify-content: start;
+    align-items: start;
+  }
+  .dismiss-button{
+    position: absolute;
+    bottom: 1%;
+    border: none;
+    display: flex;
+    justify-content: center;
+    width: 80%;
+  }
+}
+
+@media (min-width: 481px) and (max-width: 1024px) {
+  .img-tablet { display: block; 
+    height: 40rem;
+    width: 40rem;
+  }
+    .right-part{
+      width: 100%;
+      height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+}
+
+@media (min-width: 1025px) {
+  .img-desktop {
+    display: block; }
+}
